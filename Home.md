@@ -28,7 +28,7 @@ The front-end for this project was developed as a web app using Angular 2, which
 
 The back-end is developed also with JavaScript, using Node.js. Sockets were meant to be used, for real time updates and results. At the moment, a simple API with normal GET calls was implemented, because of some issues with the socket and the connection to it.
 
-Api reference: <https://github.com/GabrielAvilesR/elections-real/>
+API reference: <https://github.com/GabrielAvilesR/elections-real/>
 
 #### References
 
