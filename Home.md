@@ -20,11 +20,11 @@ This document is intended for professors and researchers in Computer Science and
 
 The scope of this project is to easily determine the popularity of a given candidate in the 2018 mexican presidential elections based on the traffic they have in Twitter (mentions, hashtags, etc). This will be achieved by using the Twitter API for mining data, analyzing it and display the results in an intuitive visual manner (i.e. graphs).
 
-### Front-end
+#### Front-end
 
 The front-end for this project was developed as a web app using Angular 2, which is a JavaScript framework. This was complemented with Material design for the beauty. For the graphs, Chart.js was the choice. All this was deployed in Firebase, for simplicity and practicality. Firebase helps us with fast deploy for iterative stages.
 
-### Back-end
+#### Back-end
 
 The back-end is developed also with JavaScript, using Node.js. Sockets were meant to be used, for real time updates and results. At the moment, a simple API with normal GET calls was implemented, because of some issues with the socket and the connection to it.
 
